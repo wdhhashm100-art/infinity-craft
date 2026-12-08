@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "infinity_craft",
+  "version": "${version}",
+  "name": "Infinity Craft Stones",
+  "description": "Five elemental stones granting inventory buffs and colored glowing effects.",
+  "authors": ["wdhhashm100-art"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.wdhhashm.infinitycraft.InfinityCraftMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": ">=26.1.2",
+    "java": ">=21"
+  }
+}
